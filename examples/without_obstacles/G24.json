@@ -1,0 +1,85 @@
+{
+  "statistics": {
+    "generation": 24,
+    "predators": {
+      "best_fitness": 0.6889555555555555,
+      "mean_fitness": 0.44114933333333334,
+      "fitness_stddev": 0.1955697806967574,
+      "mean_nodes": 12.02,
+      "max_nodes": 28,
+      "mean_height": 3.7,
+      "max_height": 6,
+      "unique_genotypes": 50,
+      "genotypic_diversity": 1.0
+    },
+    "prey": {
+      "best_fitness": 0.8513333333333334,
+      "mean_fitness": 0.5588506666666667,
+      "fitness_stddev": 0.17458195163826978,
+      "mean_nodes": 4.92,
+      "max_nodes": 13,
+      "mean_height": 2.06,
+      "max_height": 6,
+      "unique_genotypes": 37,
+      "genotypic_diversity": 0.74
+    },
+    "capture_percentage": 65.37333333333333,
+    "mean_survival_steps": 167.6552,
+    "episodes_with_captures": 4903,
+    "mean_first_capture_step": 97.55537426065673,
+    "mean_last_capture_step": 97.55537426065673,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1257414,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1257414,
+    "elapsed_seconds": 12.869073125002615,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "sub(add(protected_div(prey_1_dy, prey_1_dx), mul(square(predator_2_distance), square(prey_1_presence))), atan2(add(prey_1_dy, 0.0), square(predator_2_distance)))",
+      "nodes": [
+        "sub",
+        "add",
+        "protected_div",
+        "prey_1_dy",
+        "prey_1_dx",
+        "mul",
+        "square",
+        "predator_2_distance",
+        "square",
+        "prey_1_presence",
+        "atan2",
+        "add",
+        "prey_1_dy",
+        "0.0",
+        "square",
+        "predator_2_distance"
+      ],
+      "fitness": 0.6889555555555555
+    },
+    "prey": {
+      "expression": "protected_div(wall_bottom, predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "wall_bottom",
+        "predator_1_distance"
+      ],
+      "fitness": 0.8513333333333334
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.746,
+      "simple_heuristic": 0.7116666666666667,
+      "advanced_heuristic": 0.6448333333333334,
+      "mean": 0.7008333333333333
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.22566666666666668,
+      "advanced_heuristic": 0.221,
+      "mean": 0.4822222222222223
+    }
+  }
+}

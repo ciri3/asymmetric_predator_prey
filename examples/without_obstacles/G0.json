@@ -1,0 +1,73 @@
+{
+  "statistics": {
+    "generation": 0,
+    "predators": {
+      "best_fitness": 0.6164666666666666,
+      "mean_fitness": 0.3993653333333333,
+      "fitness_stddev": 0.15970327090877934,
+      "mean_nodes": 5.38,
+      "max_nodes": 17,
+      "mean_height": 1.88,
+      "max_height": 3,
+      "unique_genotypes": 50,
+      "genotypic_diversity": 1.0
+    },
+    "prey": {
+      "best_fitness": 0.8465111111111111,
+      "mean_fitness": 0.6006346666666667,
+      "fitness_stddev": 0.08727152838903433,
+      "mean_nodes": 4.3,
+      "max_nodes": 15,
+      "mean_height": 1.48,
+      "max_height": 3,
+      "unique_genotypes": 50,
+      "genotypic_diversity": 1.0
+    },
+    "capture_percentage": 58.2,
+    "mean_survival_steps": 180.1904,
+    "episodes_with_captures": 4365,
+    "mean_first_capture_step": 94.14158075601375,
+    "mean_last_capture_step": 94.14158075601375,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1351428,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1351428,
+    "elapsed_seconds": 10.85241104200395,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "protected_sqrt(square(sub(wall_top, prey_1_presence)))",
+      "nodes": [
+        "protected_sqrt",
+        "square",
+        "sub",
+        "wall_top",
+        "prey_1_presence"
+      ],
+      "fitness": 0.6164666666666666
+    },
+    "prey": {
+      "expression": "protected_sqrt(3.141592653589793)",
+      "nodes": [
+        "protected_sqrt",
+        "3.141592653589793"
+      ],
+      "fitness": 0.8465111111111111
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.046,
+      "simple_heuristic": 0.026166666666666664,
+      "advanced_heuristic": 0.0,
+      "mean": 0.024055555555555552
+    },
+    "prey": {
+      "random": 0.8751666666666666,
+      "simple_heuristic": 0.14883333333333332,
+      "advanced_heuristic": 0.14933333333333335,
+      "mean": 0.39111111111111113
+    }
+  }
+}

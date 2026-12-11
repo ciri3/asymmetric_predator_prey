@@ -1,0 +1,74 @@
+{
+  "statistics": {
+    "generation": 2,
+    "predators": {
+      "best_fitness": 0.6128666666666667,
+      "mean_fitness": 0.30963644444444444,
+      "fitness_stddev": 0.1015570014737816,
+      "mean_nodes": 5.16,
+      "max_nodes": 16,
+      "mean_height": 1.92,
+      "max_height": 4,
+      "unique_genotypes": 46,
+      "genotypic_diversity": 0.92
+    },
+    "prey": {
+      "best_fitness": 0.9741111111111111,
+      "mean_fitness": 0.6903635555555556,
+      "fitness_stddev": 0.11121222534804436,
+      "mean_nodes": 4.44,
+      "max_nodes": 14,
+      "mean_height": 1.86,
+      "max_height": 5,
+      "unique_genotypes": 48,
+      "genotypic_diversity": 0.96
+    },
+    "capture_percentage": 48.24,
+    "mean_survival_steps": 207.10906666666668,
+    "episodes_with_captures": 3618,
+    "mean_first_capture_step": 107.44002211166391,
+    "mean_last_capture_step": 107.44002211166391,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1553318,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1553318,
+    "elapsed_seconds": 13.669268166995607,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "max(protected_div(prey_1_dy, predator_2_distance), predator_2_dx)",
+      "nodes": [
+        "max",
+        "protected_div",
+        "prey_1_dy",
+        "predator_2_distance",
+        "predator_2_dx"
+      ],
+      "fitness": 0.6128666666666667
+    },
+    "prey": {
+      "expression": "protected_div(wall_bottom, predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "wall_bottom",
+        "predator_1_distance"
+      ],
+      "fitness": 0.9741111111111111
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.046,
+      "simple_heuristic": 0.06533333333333333,
+      "advanced_heuristic": 0.036,
+      "mean": 0.049111111111111105
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.22566666666666668,
+      "advanced_heuristic": 0.221,
+      "mean": 0.4822222222222223
+    }
+  }
+}

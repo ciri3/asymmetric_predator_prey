@@ -1,0 +1,93 @@
+{
+  "statistics": {
+    "generation": 29,
+    "predators": {
+      "best_fitness": 0.8746444444444443,
+      "mean_fitness": 0.5579235555555555,
+      "fitness_stddev": 0.22805368634383516,
+      "mean_nodes": 13.86,
+      "max_nodes": 30,
+      "mean_height": 4.1,
+      "max_height": 6,
+      "unique_genotypes": 50,
+      "genotypic_diversity": 1.0
+    },
+    "prey": {
+      "best_fitness": 0.6645555555555556,
+      "mean_fitness": 0.4420764444444445,
+      "fitness_stddev": 0.15156640040442854,
+      "mean_nodes": 6.08,
+      "max_nodes": 20,
+      "mean_height": 2.72,
+      "max_height": 6,
+      "unique_genotypes": 41,
+      "genotypic_diversity": 0.82
+    },
+    "capture_percentage": 73.50666666666666,
+    "mean_survival_steps": 132.62293333333332,
+    "episodes_with_captures": 5513,
+    "mean_first_capture_step": 72.2967531289679,
+    "mean_last_capture_step": 72.2967531289679,
+    "competitive_episodes": 7500,
+    "competitive_steps": 994672,
+    "simulated_episodes": 7500,
+    "simulated_steps": 994672,
+    "elapsed_seconds": 10.311131458998716,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "sub(add(protected_div(prey_1_dy, prey_1_dx), add(protected_div(prey_1_dx, prey_1_dx), mul(square(predator_2_distance), square(prey_1_dx)))), atan2(add(prey_1_dx, 0.0), sin(prey_1_dx)))",
+      "nodes": [
+        "sub",
+        "add",
+        "protected_div",
+        "prey_1_dy",
+        "prey_1_dx",
+        "add",
+        "protected_div",
+        "prey_1_dx",
+        "prey_1_dx",
+        "mul",
+        "square",
+        "predator_2_distance",
+        "square",
+        "prey_1_dx",
+        "atan2",
+        "add",
+        "prey_1_dx",
+        "0.0",
+        "sin",
+        "prey_1_dx"
+      ],
+      "fitness": 0.8746444444444443
+    },
+    "prey": {
+      "expression": "protected_div(cos(protected_sqrt(square(square(1.0)))), predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "cos",
+        "protected_sqrt",
+        "square",
+        "square",
+        "1.0",
+        "predator_1_distance"
+      ],
+      "fitness": 0.6645555555555556
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.8853333333333333,
+      "simple_heuristic": 0.7671666666666667,
+      "advanced_heuristic": 0.734,
+      "mean": 0.7955
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.24283333333333332,
+      "advanced_heuristic": 0.22733333333333333,
+      "mean": 0.4900555555555555
+    }
+  }
+}

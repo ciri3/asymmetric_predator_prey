@@ -1,0 +1,96 @@
+{
+  "experiment": "APP-01",
+  "replay_seed": 1,
+  "fitness": {
+    "predator": "F01",
+    "prey": "F02"
+  },
+  "config": {
+    "predator_population_size": 50,
+    "prey_population_size": 50,
+    "generations": 35,
+    "scenarios_per_matchup": 3,
+    "master_seed": 1,
+    "workers": 4,
+    "arena": {
+      "arena_side": 1.0,
+      "agent_radius": 0.02,
+      "obstacle_count": 5,
+      "obstacle_radius": 0.08
+    },
+    "simulation": {
+      "predator_max_speed": 0.01,
+      "prey_max_speed": 0.012,
+      "timeout_steps": 300
+    },
+    "initialization": {
+      "predator_count": 3,
+      "prey_count": 1,
+      "minimum_spawn_distance": 0.15,
+      "max_spawn_attempts": 10000
+    },
+    "predator_gp": {
+      "initial_min_height": 1,
+      "initial_max_height": 3,
+      "subtree_min_height": 0,
+      "subtree_max_height": 2,
+      "max_height": 6,
+      "max_nodes": 64,
+      "tournament_size": 3,
+      "crossover_probability": 1.0,
+      "mutation_probability": 0.3,
+      "elite_count": 2,
+      "subtree_mutation_weight": 0.3,
+      "node_replacement_weight": 0.2,
+      "shrink_mutation_weight": 0.15,
+      "insert_mutation_weight": 0.1,
+      "erc_uniform_weight": 0.1,
+      "erc_gaussian_weight": 0.15,
+      "erc_lower": -3.141592653589793,
+      "erc_upper": 3.141592653589793,
+      "erc_gaussian_stddev": 0.1
+    },
+    "prey_gp": {
+      "initial_min_height": 1,
+      "initial_max_height": 3,
+      "subtree_min_height": 0,
+      "subtree_max_height": 2,
+      "max_height": 6,
+      "max_nodes": 64,
+      "tournament_size": 3,
+      "crossover_probability": 1.0,
+      "mutation_probability": 0.3,
+      "elite_count": 2,
+      "subtree_mutation_weight": 0.3,
+      "node_replacement_weight": 0.2,
+      "shrink_mutation_weight": 0.15,
+      "insert_mutation_weight": 0.1,
+      "erc_uniform_weight": 0.1,
+      "erc_gaussian_weight": 0.15,
+      "erc_lower": -3.141592653589793,
+      "erc_upper": 3.141592653589793,
+      "erc_gaussian_stddev": 0.1
+    },
+    "matchmaking": {
+      "strategy": "full_round_robin",
+      "sampling_fraction": 0.5
+    },
+    "constant_optimization_schedule": {
+      "frequency": 5,
+      "top_candidates": 3,
+      "random_candidates": 2,
+      "top_opponents": 1,
+      "random_opponents": 4,
+      "optimizer": {
+        "enabled": true,
+        "method": "Nelder-Mead",
+        "max_evaluations": 20
+      }
+    }
+  },
+  "external_fitness": {
+    "enabled": true,
+    "scenarios": 20,
+    "seed": 42
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "statistics": {
+    "generation": 8,
+    "predators": {
+      "best_fitness": 0.31333333333333335,
+      "mean_fitness": 0.13373155555555555,
+      "fitness_stddev": 0.033216997237581265,
+      "mean_nodes": 4.22,
+      "max_nodes": 13,
+      "mean_height": 1.82,
+      "max_height": 5,
+      "unique_genotypes": 48,
+      "genotypic_diversity": 0.96
+    },
+    "prey": {
+      "best_fitness": 1.0,
+      "mean_fitness": 0.8662684444444444,
+      "fitness_stddev": 0.2133942109823744,
+      "mean_nodes": 6.12,
+      "max_nodes": 13,
+      "mean_height": 2.44,
+      "max_height": 5,
+      "unique_genotypes": 49,
+      "genotypic_diversity": 0.98
+    },
+    "capture_percentage": 19.506666666666668,
+    "mean_survival_steps": 259.88053333333335,
+    "episodes_with_captures": 1463,
+    "mean_first_capture_step": 94.32946001367054,
+    "mean_last_capture_step": 94.32946001367054,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1949104,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1949104,
+    "elapsed_seconds": 22.524828292000166,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "hypot(obstacle_5_distance, if_positive(prey_1_dx, prey_1_presence, -1.7409572570802587))",
+      "nodes": [
+        "hypot",
+        "obstacle_5_distance",
+        "if_positive",
+        "prey_1_dx",
+        "prey_1_presence",
+        -1.7409572570802587
+      ],
+      "fitness": 0.31333333333333335
+    },
+    "prey": {
+      "expression": "protected_div(protected_div(1.7970564604587844, predator_1_distance), predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "protected_div",
+        1.7970564604587844,
+        "predator_1_distance",
+        "predator_1_distance"
+      ],
+      "fitness": 1.0
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.2881666666666667,
+      "simple_heuristic": 0.22383333333333333,
+      "advanced_heuristic": 0.1465,
+      "mean": 0.2195
+    },
+    "prey": {
+      "random": 0.9869999999999999,
+      "simple_heuristic": 0.1695,
+      "advanced_heuristic": 0.16799999999999998,
+      "mean": 0.44149999999999995
+    }
+  }
+}

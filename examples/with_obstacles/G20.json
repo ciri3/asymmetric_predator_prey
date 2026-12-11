@@ -1,0 +1,117 @@
+{
+  "statistics": {
+    "generation": 20,
+    "predators": {
+      "best_fitness": 0.47088888888888886,
+      "mean_fitness": 0.2643671111111111,
+      "fitness_stddev": 0.13957627130323255,
+      "mean_nodes": 16.26,
+      "max_nodes": 26,
+      "mean_height": 4.18,
+      "max_height": 6,
+      "unique_genotypes": 50,
+      "genotypic_diversity": 1.0
+    },
+    "prey": {
+      "best_fitness": 0.8689111111111112,
+      "mean_fitness": 0.7356328888888889,
+      "fitness_stddev": 0.14656476650289926,
+      "mean_nodes": 10.32,
+      "max_nodes": 20,
+      "mean_height": 3.44,
+      "max_height": 6,
+      "unique_genotypes": 49,
+      "genotypic_diversity": 0.98
+    },
+    "capture_percentage": 40.36,
+    "mean_survival_steps": 220.68986666666666,
+    "episodes_with_captures": 3027,
+    "mean_first_capture_step": 103.49322761810373,
+    "mean_last_capture_step": 103.49322761810373,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1655174,
+    "simulated_episodes": 11181,
+    "simulated_steps": 2462700,
+    "elapsed_seconds": 31.96949087500252,
+    "erc": {
+      "selected_candidates": 10,
+      "local_gains": [
+        0.003555555555555534,
+        0.062222222222222234,
+        0.05622222222222223,
+        0.0484444444444444,
+        0.03511111111111115,
+        0.00022222222222234578,
+        0.0,
+        0.0815555555555556,
+        0.0,
+        0.0013333333333332975
+      ],
+      "verification_gains": [
+        0.00471111111111111,
+        0.012622222222222312,
+        -0.07404444444444447,
+        -0.006400000000000017,
+        -0.010133333333333328,
+        -0.022177777777777852,
+        0.0017555555555556213,
+        -0.006822222222222174
+      ],
+      "objective_probes": 200,
+      "additional_episodes": 3681,
+      "additional_simulated_steps": 806750,
+      "reused_episodes": 8019,
+      "elapsed_seconds": 11.916887333005434,
+      "scheduled": true
+    }
+  },
+  "champions": {
+    "predator": {
+      "expression": "hypot(mul(obstacle_4_distance, mul(-1.728709775790521, prey_1_dy)), if_positive(prey_1_dx, prey_1_dx, -2.0513787343124))",
+      "nodes": [
+        "hypot",
+        "mul",
+        "obstacle_4_distance",
+        "mul",
+        -1.728709775790521,
+        "prey_1_dy",
+        "if_positive",
+        "prey_1_dx",
+        "prey_1_dx",
+        -2.0513787343124
+      ],
+      "fitness": 0.47088888888888886
+    },
+    "prey": {
+      "expression": "hypot(protected_div(max(0.8754648544768509, obstacle_2_dx), predator_1_distance), protected_div(add(1.0, predator_1_distance), predator_1_distance))",
+      "nodes": [
+        "hypot",
+        "protected_div",
+        "max",
+        0.8754648544768509,
+        "obstacle_2_dx",
+        "predator_1_distance",
+        "protected_div",
+        "add",
+        "1.0",
+        "predator_1_distance",
+        "predator_1_distance"
+      ],
+      "fitness": 0.8689111111111112
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.44733333333333336,
+      "simple_heuristic": 0.294,
+      "advanced_heuristic": 0.16849999999999998,
+      "mean": 0.30327777777777776
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.3078333333333333,
+      "advanced_heuristic": 0.2535,
+      "mean": 0.5204444444444444
+    }
+  }
+}

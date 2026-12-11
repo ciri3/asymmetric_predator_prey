@@ -1,0 +1,80 @@
+{
+  "statistics": {
+    "generation": 16,
+    "predators": {
+      "best_fitness": 0.7037555555555556,
+      "mean_fitness": 0.42906444444444447,
+      "fitness_stddev": 0.1702392703531426,
+      "mean_nodes": 10.5,
+      "max_nodes": 21,
+      "mean_height": 4.2,
+      "max_height": 6,
+      "unique_genotypes": 50,
+      "genotypic_diversity": 1.0
+    },
+    "prey": {
+      "best_fitness": 0.9068,
+      "mean_fitness": 0.5709355555555555,
+      "fitness_stddev": 0.17230422255740313,
+      "mean_nodes": 4.06,
+      "max_nodes": 8,
+      "mean_height": 1.74,
+      "max_height": 4,
+      "unique_genotypes": 44,
+      "genotypic_diversity": 0.88
+    },
+    "capture_percentage": 61.78666666666667,
+    "mean_survival_steps": 171.28066666666666,
+    "episodes_with_captures": 4634,
+    "mean_first_capture_step": 91.67134225291325,
+    "mean_last_capture_step": 91.67134225291325,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1284605,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1284605,
+    "elapsed_seconds": 12.559647999994922,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "sub(add(protected_div(prey_1_dy, sin(prey_1_dx)), sin(protected_div(prey_1_dy, prey_1_dy))), prey_1_dy)",
+      "nodes": [
+        "sub",
+        "add",
+        "protected_div",
+        "prey_1_dy",
+        "sin",
+        "prey_1_dx",
+        "sin",
+        "protected_div",
+        "prey_1_dy",
+        "prey_1_dy",
+        "prey_1_dy"
+      ],
+      "fitness": 0.7037555555555556
+    },
+    "prey": {
+      "expression": "protected_div(wall_bottom, predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "wall_bottom",
+        "predator_1_distance"
+      ],
+      "fitness": 0.9068
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.71,
+      "simple_heuristic": 0.6876666666666666,
+      "advanced_heuristic": 0.6439999999999999,
+      "mean": 0.6805555555555555
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.22566666666666668,
+      "advanced_heuristic": 0.221,
+      "mean": 0.4822222222222223
+    }
+  }
+}

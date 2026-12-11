@@ -1,0 +1,76 @@
+{
+  "statistics": {
+    "generation": 21,
+    "predators": {
+      "best_fitness": 0.7482,
+      "mean_fitness": 0.36912666666666666,
+      "fitness_stddev": 0.21189593906583626,
+      "mean_nodes": 11.32,
+      "max_nodes": 23,
+      "mean_height": 3.84,
+      "max_height": 6,
+      "unique_genotypes": 48,
+      "genotypic_diversity": 0.96
+    },
+    "prey": {
+      "best_fitness": 0.8358222222222222,
+      "mean_fitness": 0.6308733333333333,
+      "fitness_stddev": 0.15145304576536234,
+      "mean_nodes": 4.1,
+      "max_nodes": 10,
+      "mean_height": 1.6,
+      "max_height": 4,
+      "unique_genotypes": 37,
+      "genotypic_diversity": 0.74
+    },
+    "capture_percentage": 57.18666666666667,
+    "mean_survival_steps": 189.262,
+    "episodes_with_captures": 4289,
+    "mean_first_capture_step": 106.3569596642574,
+    "mean_last_capture_step": 106.3569596642574,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1419465,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1419465,
+    "elapsed_seconds": 13.873118041999987,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "sub(atan2(prey_1_dy, prey_1_distance), protected_div(prey_1_dx, prey_1_dy))",
+      "nodes": [
+        "sub",
+        "atan2",
+        "prey_1_dy",
+        "prey_1_distance",
+        "protected_div",
+        "prey_1_dx",
+        "prey_1_dy"
+      ],
+      "fitness": 0.7482
+    },
+    "prey": {
+      "expression": "protected_div(wall_bottom, predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "wall_bottom",
+        "predator_1_distance"
+      ],
+      "fitness": 0.8358222222222222
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.8456666666666667,
+      "simple_heuristic": 0.6921666666666667,
+      "advanced_heuristic": 0.6950000000000001,
+      "mean": 0.7442777777777779
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.22566666666666668,
+      "advanced_heuristic": 0.221,
+      "mean": 0.4822222222222223
+    }
+  }
+}

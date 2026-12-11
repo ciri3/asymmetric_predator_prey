@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "asymmetric-predator-prey"
+version = "0.1.0"
+description = "Competitive coevolution in asymmetric predator-prey systems"
+requires-python = ">=3.11"
+
+dependencies = [
+    "deap==1.4.3",
+    "matplotlib",
+    "numpy",
+    "scipy>=1.17.1,<1.19",
+]
+
+[project.scripts]
+predator-prey = "predator_prey.app01:main"
+
+[project.optional-dependencies]
+visualization = [
+    "pygame",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["predator_prey"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,76 @@
+{
+  "statistics": {
+    "generation": 4,
+    "predators": {
+      "best_fitness": 0.4048888888888889,
+      "mean_fitness": 0.17911733333333335,
+      "fitness_stddev": 0.06898475938894487,
+      "mean_nodes": 3.66,
+      "max_nodes": 10,
+      "mean_height": 1.52,
+      "max_height": 4,
+      "unique_genotypes": 44,
+      "genotypic_diversity": 0.88
+    },
+    "prey": {
+      "best_fitness": 0.9952666666666666,
+      "mean_fitness": 0.8208826666666666,
+      "fitness_stddev": 0.2193299030257478,
+      "mean_nodes": 3.98,
+      "max_nodes": 10,
+      "mean_height": 1.54,
+      "max_height": 4,
+      "unique_genotypes": 48,
+      "genotypic_diversity": 0.96
+    },
+    "capture_percentage": 24.96,
+    "mean_survival_steps": 246.2648,
+    "episodes_with_captures": 1872,
+    "mean_first_capture_step": 84.71474358974359,
+    "mean_last_capture_step": 84.71474358974359,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1846986,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1846986,
+    "elapsed_seconds": 19.403235249999852,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "add(prey_1_presence, wall_right)",
+      "nodes": [
+        "add",
+        "prey_1_presence",
+        "wall_right"
+      ],
+      "fitness": 0.4048888888888889
+    },
+    "prey": {
+      "expression": "hypot(protected_div(max(1.0, predator_1_distance), predator_1_distance), obstacle_4_dx)",
+      "nodes": [
+        "hypot",
+        "protected_div",
+        "max",
+        "1.0",
+        "predator_1_distance",
+        "predator_1_distance",
+        "obstacle_4_dx"
+      ],
+      "fitness": 0.9952666666666666
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.08199999999999999,
+      "simple_heuristic": 0.10400000000000001,
+      "advanced_heuristic": 0.038,
+      "mean": 0.07466666666666667
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.2773333333333333,
+      "advanced_heuristic": 0.221,
+      "mean": 0.4994444444444444
+    }
+  }
+}

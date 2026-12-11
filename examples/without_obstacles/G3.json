@@ -1,0 +1,74 @@
+{
+  "statistics": {
+    "generation": 3,
+    "predators": {
+      "best_fitness": 0.47373333333333334,
+      "mean_fitness": 0.27912133333333333,
+      "fitness_stddev": 0.07714056423867878,
+      "mean_nodes": 4.68,
+      "max_nodes": 12,
+      "mean_height": 1.92,
+      "max_height": 4,
+      "unique_genotypes": 49,
+      "genotypic_diversity": 0.98
+    },
+    "prey": {
+      "best_fitness": 1.0,
+      "mean_fitness": 0.7208786666666667,
+      "fitness_stddev": 0.17121048117275825,
+      "mean_nodes": 3.56,
+      "max_nodes": 14,
+      "mean_height": 1.6,
+      "max_height": 5,
+      "unique_genotypes": 48,
+      "genotypic_diversity": 0.96
+    },
+    "capture_percentage": 46.4,
+    "mean_survival_steps": 216.2636,
+    "episodes_with_captures": 3480,
+    "mean_first_capture_step": 119.53362068965517,
+    "mean_last_capture_step": 119.53362068965517,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1621977,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1621977,
+    "elapsed_seconds": 14.095630541996798,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "max(predator_2_dx, protected_div(prey_1_dy, predator_1_distance))",
+      "nodes": [
+        "max",
+        "predator_2_dx",
+        "protected_div",
+        "prey_1_dy",
+        "predator_1_distance"
+      ],
+      "fitness": 0.47373333333333334
+    },
+    "prey": {
+      "expression": "protected_div(wall_bottom, predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "wall_bottom",
+        "predator_1_distance"
+      ],
+      "fitness": 1.0
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.08816666666666666,
+      "simple_heuristic": 0.06583333333333334,
+      "advanced_heuristic": 0.08033333333333334,
+      "mean": 0.07811111111111112
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.22566666666666668,
+      "advanced_heuristic": 0.221,
+      "mean": 0.4822222222222223
+    }
+  }
+}

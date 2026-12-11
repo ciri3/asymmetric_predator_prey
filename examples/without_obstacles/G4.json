@@ -1,0 +1,73 @@
+{
+  "statistics": {
+    "generation": 4,
+    "predators": {
+      "best_fitness": 0.5776888888888889,
+      "mean_fitness": 0.4128942222222222,
+      "fitness_stddev": 0.17047518648214893,
+      "mean_nodes": 5.06,
+      "max_nodes": 14,
+      "mean_height": 2.2,
+      "max_height": 6,
+      "unique_genotypes": 48,
+      "genotypic_diversity": 0.96
+    },
+    "prey": {
+      "best_fitness": 0.9456444444444444,
+      "mean_fitness": 0.5871057777777778,
+      "fitness_stddev": 0.1468161708427865,
+      "mean_nodes": 3.82,
+      "max_nodes": 11,
+      "mean_height": 1.7,
+      "max_height": 5,
+      "unique_genotypes": 48,
+      "genotypic_diversity": 0.96
+    },
+    "capture_percentage": 55.13333333333333,
+    "mean_survival_steps": 176.13173333333333,
+    "episodes_with_captures": 4135,
+    "mean_first_capture_step": 75.32962515114873,
+    "mean_last_capture_step": 75.32962515114873,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1320988,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1320988,
+    "elapsed_seconds": 11.92673300000024,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "cos(protected_div(prey_1_dy, predator_2_distance))",
+      "nodes": [
+        "cos",
+        "protected_div",
+        "prey_1_dy",
+        "predator_2_distance"
+      ],
+      "fitness": 0.5776888888888889
+    },
+    "prey": {
+      "expression": "protected_div(wall_bottom, predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "wall_bottom",
+        "predator_1_distance"
+      ],
+      "fitness": 0.9456444444444444
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.13816666666666666,
+      "simple_heuristic": 0.11433333333333333,
+      "advanced_heuristic": 0.032999999999999995,
+      "mean": 0.09516666666666666
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.22566666666666668,
+      "advanced_heuristic": 0.221,
+      "mean": 0.4822222222222223
+    }
+  }
+}

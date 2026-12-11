@@ -1,0 +1,77 @@
+{
+  "statistics": {
+    "generation": 18,
+    "predators": {
+      "best_fitness": 0.7797111111111111,
+      "mean_fitness": 0.41076666666666667,
+      "fitness_stddev": 0.18619565401831656,
+      "mean_nodes": 11.06,
+      "max_nodes": 21,
+      "mean_height": 4.06,
+      "max_height": 6,
+      "unique_genotypes": 49,
+      "genotypic_diversity": 0.98
+    },
+    "prey": {
+      "best_fitness": 0.8640444444444444,
+      "mean_fitness": 0.5892333333333333,
+      "fitness_stddev": 0.17668681653083929,
+      "mean_nodes": 4.2,
+      "max_nodes": 9,
+      "mean_height": 1.74,
+      "max_height": 3,
+      "unique_genotypes": 35,
+      "genotypic_diversity": 0.7
+    },
+    "capture_percentage": 59.70666666666666,
+    "mean_survival_steps": 176.77,
+    "episodes_with_captures": 4478,
+    "mean_first_capture_step": 93.60763733809736,
+    "mean_last_capture_step": 93.60763733809736,
+    "competitive_episodes": 7500,
+    "competitive_steps": 1325775,
+    "simulated_episodes": 7500,
+    "simulated_steps": 1325775,
+    "elapsed_seconds": 13.078699375000724,
+    "erc": null
+  },
+  "champions": {
+    "predator": {
+      "expression": "sub(square(protected_div(prey_1_dy, prey_1_dy)), protected_div(prey_1_dx, prey_1_dy))",
+      "nodes": [
+        "sub",
+        "square",
+        "protected_div",
+        "prey_1_dy",
+        "prey_1_dy",
+        "protected_div",
+        "prey_1_dx",
+        "prey_1_dy"
+      ],
+      "fitness": 0.7797111111111111
+    },
+    "prey": {
+      "expression": "protected_div(wall_bottom, predator_1_distance)",
+      "nodes": [
+        "protected_div",
+        "wall_bottom",
+        "predator_1_distance"
+      ],
+      "fitness": 0.8640444444444444
+    }
+  },
+  "external_fitness": {
+    "predator": {
+      "random": 0.6951666666666666,
+      "simple_heuristic": 0.5893333333333334,
+      "advanced_heuristic": 0.6408333333333334,
+      "mean": 0.6417777777777778
+    },
+    "prey": {
+      "random": 1.0,
+      "simple_heuristic": 0.22566666666666668,
+      "advanced_heuristic": 0.221,
+      "mean": 0.4822222222222223
+    }
+  }
+}
